@@ -1,0 +1,4 @@
+- [x] sfinder
+- [ ] sfinder-minimal
+- [ ] perfectclearfinder
+- [ ] four-tris?
